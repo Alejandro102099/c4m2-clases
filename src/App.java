@@ -16,6 +16,9 @@ public class App {
         System.out.println(book2);
         System.out.println(book3);
 
+        var person1 = new Person("Alejandro", "Anacona");
+        System.out.println(person1);
+
     /* 
     Nota: va a tener los objetos de tipo libro, book1 en esta variable guardo un objeto de tipo libro Book
     si quiero crear un libro que tengo que hacer? inicializarlo, como llamo al constructor, con New y el nombre del constructor
